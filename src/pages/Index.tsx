@@ -60,78 +60,71 @@ const Index = () => {
         </div>
       </section>
 
-      <section id="about" className="py-20 px-4">
-        <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-4 text-foreground">
-            О компании
-          </h2>
-          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-            Надежный партнер в сфере электромонтажных работ
-          </p>
-          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <Card className="border-2 hover:border-primary transition-colors">
-              <CardContent className="pt-6">
+      <section id="about" className="py-20 px-4 bg-gray-50">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <img 
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&auto=format&fit=crop" 
+                alt="Электрик за работой" 
+                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
+              />
+            </div>
+            <div>
+              <h2 className="text-4xl font-bold mb-6 text-foreground">
+                О компании
+              </h2>
+              <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
+                ЭлектроСервис — надежный партнер в сфере электромонтажных работ в Талдоме и Талдомском районе. 
+                С 2014 года мы предоставляем качественные услуги для частных домов, квартир и коммерческих объектов.
+              </p>
+              <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Icon name="Award" size={32} className="text-primary" />
+                  <div className="bg-primary/10 p-3 rounded-lg flex-shrink-0">
+                    <Icon name="Award" size={24} className="text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Опыт работы более 10 лет</h3>
+                    <h3 className="text-lg font-bold mb-1 text-foreground">Более 10 лет опыта</h3>
                     <p className="text-muted-foreground">
-                      Наша команда имеет богатый опыт в выполнении электромонтажных работ любой сложности. Мы успешно реализовали более 500 проектов в Талдоме и Талдомском районе.
+                      Успешно реализовали более 500 проектов любой сложности
                     </p>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 hover:border-primary transition-colors">
-              <CardContent className="pt-6">
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Icon name="ShieldCheck" size={32} className="text-primary" />
+                  <div className="bg-primary/10 p-3 rounded-lg flex-shrink-0">
+                    <Icon name="ShieldCheck" size={24} className="text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Гарантия качества</h3>
+                    <h3 className="text-lg font-bold mb-1 text-foreground">Гарантия до 3 лет</h3>
                     <p className="text-muted-foreground">
-                      Предоставляем официальную гарантию на все виды работ до 3 лет. Используем только сертифицированные материалы и оборудование от проверенных производителей.
+                      Официальная гарантия на все виды работ с документальным подтверждением
                     </p>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 hover:border-primary transition-colors">
-              <CardContent className="pt-6">
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Icon name="Users" size={32} className="text-primary" />
+                  <div className="bg-primary/10 p-3 rounded-lg flex-shrink-0">
+                    <Icon name="Users" size={24} className="text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Квалифицированные специалисты</h3>
+                    <h3 className="text-lg font-bold mb-1 text-foreground">Команда профессионалов</h3>
                     <p className="text-muted-foreground">
-                      Все наши электрики имеют необходимые допуски и регулярно проходят повышение квалификации. Мы соблюдаем все нормы безопасности и стандарты качества.
+                      Сертифицированные специалисты с допусками до 1000В
                     </p>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 hover:border-primary transition-colors">
-              <CardContent className="pt-6">
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Icon name="Clock" size={32} className="text-primary" />
+                  <div className="bg-primary/10 p-3 rounded-lg flex-shrink-0">
+                    <Icon name="Clock" size={24} className="text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Соблюдение сроков</h3>
+                    <h3 className="text-lg font-bold mb-1 text-foreground">Точные сроки</h3>
                     <p className="text-muted-foreground">
-                      Ценим ваше время и всегда выполняем работы точно в срок. Составляем детальный график работ и информируем вас о ходе выполнения на каждом этапе.
+                      Выполняем работы строго по графику, аварийная служба 24/7
                     </p>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
           </div>
         </div>
       </section>
