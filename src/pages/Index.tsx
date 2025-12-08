@@ -40,7 +40,7 @@ const Index = () => {
           opacity: 0.3
         }}></div>
         <div className="container mx-auto text-center relative z-10">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white drop-shadow-lg">
+          <h1 className="md:text-6xl font-bold mb-6 text-white drop-shadow-lg text-2xl">
             Электромонтажные работы в Талдоме
             <span className="block mt-2">и Талдомском районе</span>
           </h1>
