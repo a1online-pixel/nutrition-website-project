@@ -16,9 +16,11 @@ const Index = () => {
             </div>
             <div className="hidden md:flex items-center gap-6">
               <a href="#about" className="text-foreground hover:text-primary transition">О компании</a>
+              <a href="#advantages" className="text-foreground hover:text-primary transition">Преимущества</a>
               <a href="#services" className="text-foreground hover:text-primary transition">Услуги</a>
               <a href="#prices" className="text-foreground hover:text-primary transition">Цены</a>
-              <a href="#examples" className="text-foreground hover:text-primary transition">Примеры работ</a>
+              <a href="#portfolio" className="text-foreground hover:text-primary transition">Портфолио</a>
+              <a href="#faq" className="text-foreground hover:text-primary transition">FAQ</a>
               <a href="#contacts" className="text-foreground hover:text-primary transition">Контакты</a>
             </div>
             <Button className="bg-primary hover:bg-primary/90 text-white">
@@ -29,21 +31,28 @@ const Index = () => {
         </nav>
       </header>
 
-      <section className="pt-32 pb-20 px-4 bg-gradient-to-b from-blue-50 to-white">
-        <div className="container mx-auto text-center">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground">
+      <section className="pt-32 pb-20 px-4 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/90 to-blue-700/80 z-0"></div>
+        <div className="absolute inset-0 z-0" style={{
+          backgroundImage: 'url(https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1920&q=80)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          opacity: 0.3
+        }}></div>
+        <div className="container mx-auto text-center relative z-10">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white drop-shadow-lg">
             Электромонтажные работы в Талдоме
-            <span className="block text-primary mt-2">и Талдомском районе</span>
+            <span className="block mt-2">и Талдомском районе</span>
           </h1>
-          <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto drop-shadow">
             Профессиональный монтаж электропроводки, установка электрооборудования и обслуживание электросетей. Работаем быстро, качественно и с гарантией.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
+            <Button size="lg" className="bg-white text-primary hover:bg-gray-100">
               <Icon name="Phone" size={20} className="mr-2" />
               Заказать звонок
             </Button>
-            <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10">
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
               <Icon name="Calculator" size={20} className="mr-2" />
               Рассчитать стоимость
             </Button>
@@ -127,6 +136,90 @@ const Index = () => {
         </div>
       </section>
 
+      <section id="advantages" className="py-20 px-4">
+        <div className="container mx-auto">
+          <h2 className="text-4xl font-bold text-center mb-4 text-foreground">
+            Преимущества работы с нами
+          </h2>
+          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+            Почему нас выбирают клиенты в Талдоме и Талдомском районе
+          </p>
+          <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6 text-center">
+                <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                  <Icon name="Award" size={40} className="text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">Более 10 лет опыта</h3>
+                <p className="text-muted-foreground">
+                  Наша команда профессионалов выполняет электромонтажные работы с 2014 года. За это время мы реализовали более 500 проектов различной сложности.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6 text-center">
+                <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                  <Icon name="ShieldCheck" size={40} className="text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">Гарантия на работы</h3>
+                <p className="text-muted-foreground">
+                  Предоставляем официальную гарантию до 3 лет на все виды выполненных работ. Бесплатно устраняем любые дефекты в гарантийный период.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6 text-center">
+                <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                  <Icon name="FileText" size={40} className="text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">Договор</h3>
+                <p className="text-muted-foreground">
+                  Заключаем официальный договор с детальным описанием работ, сроков и стоимости. Все условия прозрачны и зафиксированы документально.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6 text-center">
+                <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                  <Icon name="Wrench" size={40} className="text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">Профессиональный инструмент</h3>
+                <p className="text-muted-foreground">
+                  Используем современное оборудование и качественный инструмент от ведущих производителей. Это гарантирует точность и качество работ.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6 text-center">
+                <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                  <Icon name="Truck" size={40} className="text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">Своя техника</h3>
+                <p className="text-muted-foreground">
+                  В нашем распоряжении собственный автопарк и специализированная техника. Быстро выезжаем на объект с необходимым оборудованием.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6 text-center">
+                <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                  <Icon name="Zap" size={40} className="text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">Оперативность</h3>
+                <p className="text-muted-foreground">
+                  Выезжаем на объект в течение 24 часов. Работаем без задержек и простоев. Аварийная бригада готова приехать в любое время суток.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       <section id="services" className="py-20 px-4 bg-blue-50">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-4 text-foreground">
@@ -136,11 +229,15 @@ const Index = () => {
             Полный спектр электромонтажных работ для частных домов, квартир и коммерческих объектов
           </p>
           <div className="grid md:grid-cols-3 gap-6">
-            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
+            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80" 
+                  alt="Монтаж электропроводки"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
+              </div>
               <CardContent className="pt-6">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-                  <Icon name="Cable" size={32} className="text-primary" />
-                </div>
                 <h3 className="text-xl font-bold mb-3 text-center text-foreground">Монтаж электропроводки</h3>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
@@ -163,11 +260,15 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
+            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1565008576549-57569a49371d?w=600&q=80" 
+                  alt="Установка освещения"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
+              </div>
               <CardContent className="pt-6">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-                  <Icon name="Lightbulb" size={32} className="text-primary" />
-                </div>
                 <h3 className="text-xl font-bold mb-3 text-center text-foreground">Установка освещения</h3>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
@@ -190,11 +291,15 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
+            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80" 
+                  alt="Монтаж электрощитов"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
+              </div>
               <CardContent className="pt-6">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-                  <Icon name="Box" size={32} className="text-primary" />
-                </div>
                 <h3 className="text-xl font-bold mb-3 text-center text-foreground">Монтаж электрощитов</h3>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
@@ -217,11 +322,15 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
+            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80" 
+                  alt="Установка розеток и выключателей"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
+              </div>
               <CardContent className="pt-6">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-                  <Icon name="Plug" size={32} className="text-primary" />
-                </div>
                 <h3 className="text-xl font-bold mb-3 text-center text-foreground">Установка розеток и выключателей</h3>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
@@ -244,11 +353,15 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
+            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&q=80" 
+                  alt="Подключение техники"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
+              </div>
               <CardContent className="pt-6">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-                  <Icon name="Home" size={32} className="text-primary" />
-                </div>
                 <h3 className="text-xl font-bold mb-3 text-center text-foreground">Подключение техники</h3>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
@@ -271,11 +384,15 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
+            <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80" 
+                  alt="Аварийный ремонт"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
+              </div>
               <CardContent className="pt-6">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-                  <Icon name="Wrench" size={32} className="text-primary" />
-                </div>
                 <h3 className="text-xl font-bold mb-3 text-center text-foreground">Аварийный ремонт</h3>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
@@ -406,13 +523,210 @@ const Index = () => {
         </div>
       </section>
 
-      <section id="examples" className="py-20 px-4 bg-blue-50">
+      <section id="portfolio" className="py-20 px-4 bg-blue-50">
+        <div className="container mx-auto">
+          <h2 className="text-4xl font-bold text-center mb-4 text-foreground">
+            Портфолио наших работ
+          </h2>
+          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+            Реализованные проекты в Талдоме и Талдомском районе
+          </p>
+          <div className="grid md:grid-cols-4 gap-4 max-w-7xl mx-auto">
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=400&q=80" 
+                alt="Электрощит в частном доме"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Электрощит в частном доме</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400&q=80" 
+                alt="Монтаж проводки"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Монтаж проводки</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&q=80" 
+                alt="Установка розеток"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Установка розеток</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1565008576549-57569a49371d?w=400&q=80" 
+                alt="Освещение квартиры"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Освещение квартиры</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=400&q=80" 
+                alt="Прокладка кабелей"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Прокладка кабелей</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&q=80" 
+                alt="Ремонт электрики"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Ремонт электрики</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&q=80" 
+                alt="Подключение техники"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Подключение техники</p>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg border-2 border-border hover:border-primary transition-colors cursor-pointer">
+              <img 
+                src="https://images.unsplash.com/photo-1621905252472-e06f6857d1ea?w=400&q=80" 
+                alt="Уличное освещение"
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                <p className="text-white font-semibold">Уличное освещение</p>
+              </div>
+            </div>
+          </div>
+          
+          <div className="mt-12 text-center">
+            <Card className="inline-block border-2 hover:border-primary transition-colors">\n              <CardContent className="pt-6">
+                <div className="flex items-center gap-4">
+                  <Icon name="Camera" size={48} className="text-primary" />
+                  <div className="text-left">
+                    <h3 className="font-bold text-lg text-foreground mb-1">Более 500 реализованных проектов</h3>
+                    <p className="text-muted-foreground">Фотографируем каждый этап работ для вашего спокойствия</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" className="py-20 px-4">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold text-center mb-4 text-foreground">
+            Часто задаваемые вопросы
+          </h2>
+          <p className="text-center text-muted-foreground mb-12">
+            Ответы на популярные вопросы о наших услугах
+          </p>
+          <div className="space-y-4">
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6">
+                <h3 className="text-lg font-bold mb-2 text-foreground flex items-center gap-2">
+                  <Icon name="HelpCircle" size={20} className="text-primary" />
+                  Сколько времени занимает электромонтаж квартиры?
+                </h3>
+                <p className="text-muted-foreground pl-7">
+                  Сроки зависят от площади и объема работ. В среднем электромонтаж однокомнатной квартиры занимает 3-5 дней, двухкомнатной — 5-7 дней, трехкомнатной — 7-10 дней. Точные сроки определяются после осмотра объекта.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6">
+                <h3 className="text-lg font-bold mb-2 text-foreground flex items-center gap-2">
+                  <Icon name="HelpCircle" size={20} className="text-primary" />
+                  Какие гарантии вы предоставляете?
+                </h3>
+                <p className="text-muted-foreground pl-7">
+                  Мы предоставляем официальную гарантию на все виды работ от 1 до 3 лет в зависимости от типа работ. На материалы действует гарантия производителя. Все гарантийные обязательства прописываются в договоре.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6">
+                <h3 className="text-lg font-bold mb-2 text-foreground flex items-center gap-2">
+                  <Icon name="HelpCircle" size={20} className="text-primary" />
+                  Нужно ли мне покупать материалы самостоятельно?
+                </h3>
+                <p className="text-muted-foreground pl-7">
+                  Необязательно. Мы можем закупить все необходимые материалы самостоятельно по оптовым ценам с гарантией качества. Также вы можете приобрести материалы сами — мы составим подробную спецификацию с наименованиями и количеством.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6">
+                <h3 className="text-lg font-bold mb-2 text-foreground flex items-center gap-2">
+                  <Icon name="HelpCircle" size={20} className="text-primary" />
+                  Выезжаете ли вы за пределы Талдома?
+                </h3>
+                <p className="text-muted-foreground pl-7">
+                  Да, мы работаем по всему Талдомскому району и ближайшим населенным пунктам. Выезд мастера для осмотра и составления сметы бесплатный в радиусе 20 км от Талдома.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6">
+                <h3 className="text-lg font-bold mb-2 text-foreground flex items-center gap-2">
+                  <Icon name="HelpCircle" size={20} className="text-primary" />
+                  Можно ли вызвать электрика в выходные или ночью?
+                </h3>
+                <p className="text-muted-foreground pl-7">
+                  Да, наша аварийная служба работает 24/7. При аварийных ситуациях выезжаем в любое время. Плановые работы выполняем в будние дни с 9:00 до 18:00, в субботу с 10:00 до 16:00. Работа в выходные и ночное время оплачивается по повышенному тарифу.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 hover:border-primary transition-colors">
+              <CardContent className="pt-6">
+                <h3 className="text-lg font-bold mb-2 text-foreground flex items-center gap-2">
+                  <Icon name="HelpCircle" size={20} className="text-primary" />
+                  Как производится оплата?
+                </h3>
+                <p className="text-muted-foreground pl-7">
+                  Оплата производится поэтапно: 30% аванс после подписания договора, 40% после завершения основных работ, 30% после сдачи объекта и подписания акта выполненных работ. Принимаем наличные и безналичный расчет.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-4 bg-blue-50" id="examples-old">
         <div className="container mx-auto">
           <h2 className="text-4xl font-bold text-center mb-4 text-foreground">
             Примеры наших работ
           </h2>
           <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-            Реализованные проекты в Талдоме и Талдомском районе
+            Подробное описание выполненных проектов
           </p>
           <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             <Card className="hover:shadow-lg transition-shadow border-2 hover:border-primary">
@@ -582,7 +896,11 @@ const Index = () => {
                       <a href="tel:+79991234567" className="text-primary hover:underline text-lg">
                         +7 (999) 123-45-67
                       </a>
-                      <p className="text-sm text-muted-foreground">Ежедневно с 8:00 до 20:00</p>
+                      <p className="text-sm text-muted-foreground mt-1">График работы:</p>
+                      <p className="text-sm text-muted-foreground">Пн-Пт: 9:00 - 18:00</p>
+                      <p className="text-sm text-muted-foreground">Сб: 10:00 - 16:00</p>
+                      <p className="text-sm text-muted-foreground">Вс: Выходной</p>
+                      <p className="text-xs text-primary mt-1">* Аварийная служба 24/7</p>
                     </div>
                   </div>
 
@@ -678,9 +996,11 @@ const Index = () => {
           </p>
           <div className="flex justify-center gap-6 mb-4 text-gray-300">
             <a href="#about" className="hover:text-primary transition">О компании</a>
+            <a href="#advantages" className="hover:text-primary transition">Преимущества</a>
             <a href="#services" className="hover:text-primary transition">Услуги</a>
             <a href="#prices" className="hover:text-primary transition">Цены</a>
-            <a href="#examples" className="hover:text-primary transition">Работы</a>
+            <a href="#portfolio" className="hover:text-primary transition">Портфолио</a>
+            <a href="#faq" className="hover:text-primary transition">FAQ</a>
             <a href="#contacts" className="hover:text-primary transition">Контакты</a>
           </div>
           <div className="text-gray-400 text-sm">
